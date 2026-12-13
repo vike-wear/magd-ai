@@ -1,0 +1,18 @@
+name = "magd-ai"
+main = "src/worker.js"
+compatibility_date = "2026-12-13"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "magd-ai-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+OWNER_EMAIL = "PUT_YOUR_EMAIL_HERE"
+AI_API_URL = "https://api.openai.com/v1/chat/completions"
+AI_MODEL = "gpt-4o-mini"
